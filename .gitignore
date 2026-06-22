@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local datasets and generated training outputs
+newplantvillage/
+data/
+dataset/
+datasets/
+best_crop_disease_model.pth
+training_history*.png
+confusion_matrix*.png
+classification_report*.txt
+
+# Keep the production model tracked
+!crop_disease_model.pth
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
